@@ -1,0 +1,6 @@
+{
+  "uri": "bolt://localhost:7687",
+  "user": "",
+  "password": "",
+  "database": "neo4j"
+}

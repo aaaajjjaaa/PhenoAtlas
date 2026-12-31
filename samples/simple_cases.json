@@ -1,0 +1,38 @@
+[
+  {
+    "doc_id": "DEMO-1",
+    "text": "Fever and cough.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Fever",
+        "hpo": "HP:0001945"
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "cough",
+        "hpo": "HP:0012735"
+      }
+    ]
+  },
+  {
+    "doc_id": "DEMO-2",
+    "text": "Ataxia and hypotonia.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Ataxia",
+        "hpo": "HP:0001251"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "text": "hypotonia",
+        "hpo": "HP:0001252"
+      }
+    ]
+  }
+]

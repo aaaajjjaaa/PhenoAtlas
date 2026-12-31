@@ -1,0 +1,48 @@
+{
+  "pmc_id": "",
+  "pmid": "",
+  "full_text": [
+    {
+      "section_type": "TITLE",
+      "offset": 0,
+      "text": "Patient A has fever and cough."
+    }
+  ],
+  "patient": [
+    {
+      "patient_id": "A",
+      "mention": [
+        {
+          "text": "Patient A",
+          "offset": 0,
+          "length": 9
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "type": "Phenotype",
+      "identifier": "HP:0001945",
+      "offset": 14,
+      "length": 5,
+      "text": "fever"
+    },
+    {
+      "type": "Phenotype",
+      "identifier": "HP:0012735",
+      "offset": 24,
+      "length": 5,
+      "text": "cough"
+    }
+  ],
+  "association": [
+    {
+      "patient_id": "A",
+      "phenotype": [
+        "HP:0001945",
+        "HP:0012735"
+      ]
+    }
+  ]
+}
